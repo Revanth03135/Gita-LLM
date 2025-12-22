@@ -22,7 +22,7 @@ The `ai-chatbot` folder is a **Next.js 16** application built with the **App Rou
 - **AI SDK (Vercel)** - For AI chat functionality and streaming
 - **Drizzle ORM** - Type-safe database ORM
 - **PostgreSQL** - Database for storing chat history
-- **Next Auth v5** - Authentication system
+- **NextAuth v5** - Authentication system
 
 ### Other Key Libraries
 - **CodeMirror** - Code editing capabilities
@@ -91,7 +91,7 @@ ai-chatbot/
 │
 ├── lib/                         # Utility libraries
 │   ├── ai/                      # AI SDK configurations
-│   │   └── models.ts           # Model definitions
+│   │   └── models.ts           # AI model configurations (GPT, Claude, etc.)
 │   ├── db/                      # Database utilities
 │   │   ├── schema.ts           # Database schema
 │   │   └── migrate.ts          # Migration scripts
@@ -206,7 +206,7 @@ Root Layout (app/layout.tsx)
 
 #### **Tailwind CSS**
 - Utility classes for rapid UI development
-- Custom plugins: `tailwindcss-animate`, `@tailwindcss/typography`
+- Extended with plugins: `tailwindcss-animate`, `@tailwindcss/typography`
 - Responsive design with breakpoints
 - Component variants using `class-variance-authority`
 
